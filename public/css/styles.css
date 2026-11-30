@@ -55,18 +55,18 @@ a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-ra
 .brand { display: inline-flex; align-items: center; gap: .75rem; color: var(--ink); text-decoration: none; line-height: 1.2; }
 .brand-mark {
   display: grid;
-  width: 42px;
-  height: 42px;
+  min-width: 76px;
+  height: 48px;
+  padding-inline: .65rem;
   place-items: center;
   color: var(--white);
   background: var(--green);
   border-radius: 13px 13px 13px 4px;
-  font-size: .85rem;
+  font-size: 1.05rem;
   font-weight: 800;
-  letter-spacing: -.06em;
+  letter-spacing: .02em;
 }
 .brand-name { font-size: .92rem; font-weight: 800; letter-spacing: -.02em; }
-.brand-name span { display: block; color: var(--muted); font-size: .77rem; font-weight: 600; }
 .site-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: .25rem; }
 .site-nav a { padding: .55rem .8rem; color: var(--muted); border-radius: 999px; font-size: .9rem; font-weight: 650; text-decoration: none; }
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--green-dark); background: var(--pale); }
@@ -76,6 +76,7 @@ a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-ra
 .hero-inner { position: relative; z-index: 1; width: min(1120px, calc(100% - 3rem)); margin: 0 auto; padding: 6rem 0 3rem; }
 .eyebrow { margin: 0 0 .85rem; color: var(--lime); font-size: .75rem; font-weight: 800; letter-spacing: .14em; line-height: 1.4; text-transform: uppercase; }
 .eyebrow-dark { color: var(--green); }
+.hero-acronym { margin: 0 0 .7rem; color: var(--lime); font-size: clamp(1.25rem, 2.4vw, 1.8rem); font-weight: 800; letter-spacing: .08em; line-height: 1.2; }
 h1, h2, h3, p { margin-top: 0; }
 .hero h1 { max-width: 780px; margin-bottom: 1.25rem; font-size: clamp(2.6rem, 6vw, 5.2rem); font-weight: 760; letter-spacing: -.065em; line-height: 1.02; }
 .hero-lead { max-width: 660px; margin-bottom: 1.8rem; color: #d5e4dc; font-size: clamp(1.05rem, 2vw, 1.25rem); }
@@ -193,7 +194,7 @@ code { padding: .12rem .35rem; color: var(--green-dark); background: var(--pale)
   .header-inner, .footer-inner, .hero-inner, .page-hero-inner, .section, .content-width { width: min(100% - 2rem, 820px); }
   .header-inner { gap: .75rem; }
   .brand-name { font-size: .85rem; }
-  .brand-name span { font-size: .72rem; }
+  .brand-mark { min-width: 68px; height: 44px; font-size: .95rem; }
   .site-nav { gap: 0; }
   .site-nav a { padding: .48rem .52rem; font-size: .8rem; }
   .hero-inner { padding-block: 3.7rem 2.3rem; }
