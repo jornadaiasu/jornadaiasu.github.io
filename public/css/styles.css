@@ -76,7 +76,7 @@ a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; border-ra
 .hero-inner { position: relative; z-index: 1; width: min(1120px, calc(100% - 3rem)); margin: 0 auto; padding: 6rem 0 3rem; }
 .eyebrow { margin: 0 0 .85rem; color: var(--lime); font-size: .75rem; font-weight: 800; letter-spacing: .14em; line-height: 1.4; text-transform: uppercase; }
 .eyebrow-dark { color: var(--green); }
-.hero-acronym { margin: 0 0 .7rem; color: var(--lime); font-size: clamp(1.25rem, 2.4vw, 1.8rem); font-weight: 800; letter-spacing: .08em; line-height: 1.2; }
+.hero-acronym { margin: 0 0 .7rem; color: var(--lime); font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 800; letter-spacing: .04em; line-height: 1.2; }
 h1, h2, h3, p { margin-top: 0; }
 .hero h1 { max-width: 780px; margin-bottom: 1.25rem; font-size: clamp(2.6rem, 6vw, 5.2rem); font-weight: 760; letter-spacing: -.065em; line-height: 1.02; }
 .hero-lead { max-width: 660px; margin-bottom: 1.8rem; color: #d5e4dc; font-size: clamp(1.05rem, 2vw, 1.25rem); }
