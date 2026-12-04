@@ -142,7 +142,6 @@ h1, h2, h3, p { margin-top: 0; }
 .organization-section .committee-heading { margin-top: 3rem; }
 .people-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .person-card { display: flex; align-items: center; gap: 1rem; padding: 1.25rem; background: var(--white); border: 1px solid var(--line); border-radius: 8px; box-shadow: var(--shadow); }
-.person-initials { display: grid; flex: 0 0 54px; width: 54px; height: 54px; place-items: center; color: var(--green-dark); background: var(--lime); border-radius: 50%; font-weight: 800; }
 .person-card h3 { margin: 0 0 .25rem; font-size: 1.05rem; }
 .person-card h3 a { text-decoration-thickness: 1px; }
 .person-card p { margin: 0; color: var(--muted); font-size: .9rem; }
