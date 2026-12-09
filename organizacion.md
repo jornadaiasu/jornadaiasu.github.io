@@ -20,5 +20,4 @@
 * [Jessica Díaz Fernández](https://portalcientifico.upm.es/es/ipublic/researcher/309450) — Universidad Politécnica de Madrid
 * [José Elías Herrero Jaraba](https://diec2.unizar.es/personal/jose-elias-herrero-jaraba-0) — Universidad de Zaragoza
 * [Manuel Palomo Duarte](https://produccioncientifica.uca.es/investigadores/113142/detalle) — Universidad de Cádiz
-* [Michel Maes Bermejo](https://servicios.urjc.es/pdi/ver/michel.maes) — Universidad Rey Juan Carlos
 * [Pablo García Sánchez](https://www.ugr.es/personal/pablo-garcia-sanchez) — Universidad de Granada
