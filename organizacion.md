@@ -13,11 +13,12 @@
 
 ## Comité organizador
 
-* [Carlos González Morcillo](https://www.esi.uclm.es/www/cglez/sobre-mi) — Universidad de Castilla-La Mancha
+* [Carlos González Morcillo](https://www.esi.uclm.es/www/cglez/sobre-mi) — Grupo 9 de Universidades (G-9)
 * [David Escudero Mancebo](https://portaldelaciencia.uva.es/investigadores/178597/detalle) — Universidad de Valladolid
 * [Fernando Pescador del Oso](https://portalcientifico.upm.es/es/ipublic/researcher/303577) — Universidad Politécnica de Madrid
 * [Francisco Javier Rodríguez Lera](https://portalcientifico.unileon.es/investigadores/97448/detalle) — Universidad de León
 * [Jessica Díaz Fernández](https://portalcientifico.upm.es/es/ipublic/researcher/309450) — Universidad Politécnica de Madrid
 * [José Elías Herrero Jaraba](https://sideral.unizar.es/sideral/cv/jose-elias-herrero-jaraba) — Universidad de Zaragoza
 * [Manuel Palomo Duarte](https://produccioncientifica.uca.es/investigadores/113142/detalle) — Universidad de Cádiz
-* [Pablo García Sánchez](https://www.ugr.es/personal/pablo-garcia-sanchez) — Universidad de Granada
+* [María Isabel García Arenas](https://www.ugr.es/personal/maria-isabel-garcia-arenas) — Universidad de Granada
+* [Pablo García Sánchez](https://fergunet.github.io/) — Universidad de Granada
