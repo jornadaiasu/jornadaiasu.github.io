@@ -18,6 +18,6 @@
 * [Fernando Pescador del Oso](https://portalcientifico.upm.es/es/ipublic/researcher/303577) — Universidad Politécnica de Madrid
 * [Francisco Javier Rodríguez Lera](https://portalcientifico.unileon.es/investigadores/97448/detalle) — Universidad de León
 * [Jessica Díaz Fernández](https://portalcientifico.upm.es/es/ipublic/researcher/309450) — Universidad Politécnica de Madrid
-* [José Elías Herrero Jaraba](https://diec2.unizar.es/personal/jose-elias-herrero-jaraba-0) — Universidad de Zaragoza
+* [José Elías Herrero Jaraba](https://sideral.unizar.es/sideral/cv/jose-elias-herrero-jaraba) — Universidad de Zaragoza
 * [Manuel Palomo Duarte](https://produccioncientifica.uca.es/investigadores/113142/detalle) — Universidad de Cádiz
 * [Pablo García Sánchez](https://www.ugr.es/personal/pablo-garcia-sanchez) — Universidad de Granada
