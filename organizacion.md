@@ -22,3 +22,4 @@
 * [Manuel Palomo Duarte](https://produccioncientifica.uca.es/investigadores/113142/detalle) — Universidad de Cádiz
 * [María Isabel García Arenas](https://www.ugr.es/personal/maria-isabel-garcia-arenas) — Universidad de Granada
 * [Pablo García Sánchez](https://fergunet.github.io/) — Universidad de Granada
+* [Salvador Ros Muñoz](https://www.uned.es/universidad/docentes/informatica/salvador-ros-munoz.html) — Universidad Nacional de Educación a Distancia
