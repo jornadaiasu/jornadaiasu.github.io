@@ -5,15 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Jornada sobre IA Soberana en la Universidad. 12 de febrero de 2027, Campus de Móstoles de la Universidad Rey Juan Carlos.">
   <title>Jornada sobre IA Soberana en la Universidad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="js/theme-init.js"></script>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
   <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Jornada sobre IA Soberana, inicio">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="JIASU, inicio">
         <span class="brand-mark" aria-hidden="true">JIASU</span>
-        <span class="brand-name">Jornada sobre IA Soberana en la Universidad</span>
+        <span class="brand-name">Jornada sobre IA Soberana</span>
       </a>
       <nav class="site-nav" aria-label="Navegación principal">
         <a href="index.html" aria-current="page">Inicio</a>
@@ -21,90 +26,121 @@
         <a href="organizacion.html">Organización</a>
         <a href="contribuciones.html">Ponencias</a>
       </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Activar modo oscuro" aria-pressed="false">
+        <span class="ico-moon" aria-hidden="true">☾</span>
+        <span class="ico-sun" aria-hidden="true">☀</span>
+      </button>
     </div>
   </header>
 
   <main id="contenido">
+    <!-- Portada -->
     <section class="hero">
-      <div class="hero-inner">
-        <p class="hero-acronym">JIASU: Jornada sobre IA Soberana en la Universidad</p>
-        <h1>Capacidades soberanas para la universidad del futuro</h1>
-        <p class="hero-lead">Una jornada para compartir experiencias y pensar, en comunidad, cómo desarrollar y desplegar inteligencia artificial abierta en nuestras universidades.</p>
-        <div class="hero-actions">
-          <a class="button button-light" href="contribuciones.html">Presenta una ponencia <span aria-hidden="true">→</span></a>
-          <a class="text-link text-link-light" href="manifiesto.html">Lee el manifiesto</a>
+      <div class="hero-glow glow-one" aria-hidden="true"></div>
+      <div class="hero-glow glow-two" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow reveal">12 de febrero de 2027 · Campus de Móstoles (URJC)</p>
+        <h1 class="reveal">Capacidades <em>soberanas</em> para la universidad del futuro</h1>
+        <p class="lead reveal">JIASU: una jornada para compartir experiencias y pensar, en comunidad, cómo desarrollar y desplegar inteligencia artificial abierta en nuestras universidades.</p>
+        <div class="actions reveal">
+          <a class="btn btn-primary" href="contribuciones.html">Presenta una ponencia <span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="manifiesto.html">Lee el manifiesto</a>
         </div>
-        <div class="event-facts" aria-label="Datos de la Jornada">
-          <div class="event-fact"><span class="fact-label">Fecha</span><strong>12 de febrero de 2027</strong></div>
-          <div class="event-fact"><span class="fact-label">Lugar</span><strong>Campus de Móstoles<br>Universidad Rey Juan Carlos<br>Móstoles (Madrid)</strong></div>
-          <div class="event-fact"><span class="fact-label">Formato</span><strong>Encuentro presencial</strong></div>
+        <p class="countdown-chip reveal" role="status">
+          <span class="pulse" aria-hidden="true"></span>
+          Faltan <strong id="cdDays">—</strong>&nbsp;días para la Jornada
+        </p>
+        <div class="facts reveal">
+          <div class="fact"><span class="label">Fecha</span><span class="value">12 de febrero de 2027</span></div>
+          <div class="fact"><span class="label">Lugar</span><span class="value">Campus de Móstoles<br>Universidad Rey Juan Carlos<br>Móstoles (Madrid)</span></div>
+          <div class="fact"><span class="label">Formato</span><span class="value">Encuentro presencial</span></div>
         </div>
       </div>
-      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
-      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
     </section>
 
-    <section class="section section-intro">
-      <div class="section-heading">
-        <p class="eyebrow eyebrow-dark">El encuentro</p>
-        <h2>Una conversación necesaria para la universidad</h2>
-      </div>
-      <div class="intro-copy">
-        <p>La inteligencia artificial está transformando la docencia, la investigación y la gestión universitaria. La Jornada sobre IA Soberana en la Universidad será un espacio para compartir experiencias y reflexionar sobre el uso y el despliegue de la inteligencia artificial abierta en este ámbito.</p>
-        <p>El objetivo es poner en común capacidades, decisiones y aprendizajes que ayuden a las universidades a integrar estas tecnologías de acuerdo con sus necesidades, valores y objetivos.</p>
-        <a class="text-link" href="manifiesto.html">Conoce la motivación y las ideas del manifiesto <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
-
-    <section class="section section-topics">
-      <div class="section-heading section-heading-wide">
-        <p class="eyebrow eyebrow-dark">Temas de la Jornada</p>
-        <h2>Experiencias concretas, estrategias compartidas</h2>
-        <p>Invitamos a la comunidad universitaria a contribuir desde distintas disciplinas, áreas y niveles de experiencia.</p>
-      </div>
-      <div class="topic-grid">
-        <article class="topic-card">
-          <span class="topic-number" aria-hidden="true">01</span>
-          <h3>Investigación</h3>
-          <p>Usos de IA abierta, ciencia abierta, reproducibilidad y protección del conocimiento.</p>
-        </article>
-        <article class="topic-card">
-          <span class="topic-number" aria-hidden="true">02</span>
-          <h3>Docencia</h3>
-          <p>Experiencias educativas, herramientas y modelos alineados con las necesidades docentes.</p>
-        </article>
-        <article class="topic-card">
-          <span class="topic-number" aria-hidden="true">03</span>
-          <h3>Gestión universitaria</h3>
-          <p>Despliegue de servicios, infraestructuras, integración y estrategias institucionales.</p>
-        </article>
-        <article class="topic-card">
-          <span class="topic-number" aria-hidden="true">04</span>
-          <h3>Evaluación y comparativas</h3>
-          <p>Comparativas de herramientas, modelos o enfoques, y lecciones aprendidas en la práctica.</p>
-        </article>
-      </div>
-      <div class="section-cta">
-        <p>¿Tienes una experiencia, un plan o una pregunta que quieras compartir?</p>
-        <a class="button button-dark" href="contribuciones.html">Consulta la petición de ponencias <span aria-hidden="true">→</span></a>
+    <!-- El encuentro -->
+    <section class="section">
+      <div class="container intro">
+        <div class="section-head reveal">
+          <p class="eyebrow">El encuentro</p>
+          <h2>Una conversación necesaria para la universidad</h2>
+        </div>
+        <div class="intro-copy reveal">
+          <p>La inteligencia artificial está transformando la docencia, la investigación y la gestión universitaria. La Jornada sobre IA Soberana en la Universidad será un espacio para compartir experiencias y reflexionar sobre el uso y el despliegue de la inteligencia artificial abierta en este ámbito.</p>
+          <p>El objetivo es poner en común capacidades, decisiones y aprendizajes que ayuden a las universidades a integrar estas tecnologías de acuerdo con sus necesidades, valores y objetivos.</p>
+          <p><a class="text-link" href="manifiesto.html">Conoce la motivación y las ideas del manifiesto <span aria-hidden="true">→</span></a></p>
+        </div>
       </div>
     </section>
 
-    <section class="closing-banner">
-      <div>
-        <p class="eyebrow">12 · 02 · 2027</p>
-        <h2>Nos vemos en Móstoles</h2>
-        <p>Campus de Móstoles de la Universidad Rey Juan Carlos</p>
+    <!-- Temas -->
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Temas de la Jornada</p>
+          <h2>Experiencias concretas, estrategias compartidas</h2>
+          <p>Invitamos a la comunidad universitaria a contribuir desde distintas disciplinas, áreas y niveles de experiencia.</p>
+        </div>
+        <div class="topics-grid">
+          <article class="topic-card reveal">
+            <h3>Investigación</h3>
+            <p>Usos de IA abierta, ciencia abierta, reproducibilidad y protección del conocimiento.</p>
+          </article>
+          <article class="topic-card reveal">
+            <h3>Docencia</h3>
+            <p>Experiencias educativas, herramientas y modelos alineados con las necesidades docentes.</p>
+          </article>
+          <article class="topic-card reveal">
+            <h3>Gestión universitaria</h3>
+            <p>Despliegue de servicios, infraestructuras, integración y estrategias institucionales.</p>
+          </article>
+          <article class="topic-card reveal">
+            <h3>Evaluación y comparativas</h3>
+            <p>Comparativas de herramientas, modelos o enfoques, y lecciones aprendidas en la práctica.</p>
+          </article>
+        </div>
+        <div class="cta-strip reveal">
+          <p>¿Tienes una experiencia, un plan o una pregunta que quieras compartir?</p>
+          <a class="btn btn-primary" href="contribuciones.html">Consulta la petición de ponencias <span class="arr" aria-hidden="true">→</span></a>
+        </div>
       </div>
-      <a class="button button-light" href="organizacion.html">Conoce la organización</a>
+    </section>
+
+    <!-- Cita del manifiesto -->
+    <section class="quote-section">
+      <div class="container">
+        <figure class="quote-inner reveal">
+          <span class="qmark" aria-hidden="true">“</span>
+          <blockquote>Es fundamental que la Universidad controle y pueda dirigir este proceso, o corre el riesgo de perder su razón de ser.</blockquote>
+          <figcaption>— Manifiesto JIASU · Capacidades soberanas de IA en la Universidad</figcaption>
+          <a class="text-link" href="manifiesto.html">Lee el manifiesto completo <span aria-hidden="true">→</span></a>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Cierre -->
+    <section class="cta-banner">
+      <div class="cta-glow" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <div class="container cta-inner">
+        <div class="reveal">
+          <p class="eyebrow">12 · 02 · 2027</p>
+          <h2>Nos vemos en Móstoles</h2>
+          <p>Campus de Móstoles de la Universidad Rey Juan Carlos</p>
+        </div>
+        <a class="btn btn-lime reveal" href="organizacion.html">Conoce la organización <span class="arr" aria-hidden="true">→</span></a>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
+    <div class="container footer-inner">
       <p><strong>JIASU: Jornada sobre IA Soberana en la Universidad</strong><br>12 de febrero de 2027 · Campus de Móstoles, Universidad Rey Juan Carlos</p>
       <a href="https://github.com/jgbarah/jornadaiasu.github.io">Repositorio del sitio <span aria-hidden="true">↗</span></a>
     </div>
   </footer>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>

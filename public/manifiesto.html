@@ -5,15 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Manifiesto sobre capacidades soberanas de inteligencia artificial en la Universidad.">
   <title>Manifiesto — Jornada sobre IA Soberana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="js/theme-init.js"></script>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
   <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Jornada sobre IA Soberana, inicio">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="JIASU, inicio">
         <span class="brand-mark" aria-hidden="true">JIASU</span>
-        <span class="brand-name">Jornada sobre IA Soberana en la Universidad</span>
+        <span class="brand-name">Jornada sobre IA Soberana</span>
       </a>
       <nav class="site-nav" aria-label="Navegación principal">
         <a href="index.html">Inicio</a>
@@ -21,17 +26,23 @@
         <a href="organizacion.html">Organización</a>
         <a href="contribuciones.html">Ponencias</a>
       </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Activar modo oscuro" aria-pressed="false">
+        <span class="ico-moon" aria-hidden="true">☾</span>
+        <span class="ico-sun" aria-hidden="true">☀</span>
+      </button>
     </div>
   </header>
 
   <main id="contenido">
     <section class="page-hero">
-      <div class="page-hero-inner">
-        <h1>Manifiesto</h1>
-        <p class="page-hero-subtitle">Capacidades soberanas sobre inteligencia artificial en la Universidad</p>
+      <div class="hero-glow glow-one" aria-hidden="true"></div>
+      <div class="container page-hero-inner">
+        <h1 class="reveal">Manifiesto</h1>
+        <p class="subtitle reveal">Capacidades soberanas sobre inteligencia artificial en la Universidad</p>
       </div>
     </section>
-    <article class="document content-width">
+
+    <article class="document">
       <p>El conocimiento es el núcleo de la Universidad. La inteligencia artificial es el desarrollo tecnológico que más afecta a este núcleo, probablemente desde que la Universidad existe. Es fundamental que la Universidad, como sistema de producción y difusión de conocimiento, tenga las máximas capacidades soberanas para gestionar esta tecnología.</p>
       <p>En un futuro próximo la docencia, la investigación y la gestión universitaria estarán mediadas por IA. Es fundamental que la Universidad controle y pueda dirigir este proceso, o corre el riesgo de perder su razón de ser.</p>
       <p>Algunas implicaciones fundamentales:</p>
@@ -96,10 +107,12 @@
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
+    <div class="container footer-inner">
       <p><strong>JIASU: Jornada sobre IA Soberana en la Universidad</strong><br>12 de febrero de 2027 · Campus de Móstoles, Universidad Rey Juan Carlos</p>
       <a href="index.html">Volver al inicio <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>

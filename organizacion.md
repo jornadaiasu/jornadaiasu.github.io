@@ -17,9 +17,12 @@
 * [David Escudero Mancebo](https://portaldelaciencia.uva.es/investigadores/178597/detalle) — Universidad de Valladolid
 * [Fernando Pescador del Oso](https://portalcientifico.upm.es/es/ipublic/researcher/303577) — Universidad Politécnica de Madrid
 * [Francisco Javier Rodríguez Lera](https://portalcientifico.unileon.es/investigadores/97448/detalle) — Universidad de León
+* [Jaime Luis Busquets Mataix](https://www.upv.es/ficha-personal/busquets) — Universitat Politècnica de València
 * [Jessica Díaz Fernández](https://portalcientifico.upm.es/es/ipublic/researcher/309450) — Universidad Politécnica de Madrid
 * [José Elías Herrero Jaraba](https://sideral.unizar.es/sideral/cv/jose-elias-herrero-jaraba) — Universidad de Zaragoza
+* [Maite Martín Valdivia](https://blogs.ujaen.es/maite/) — Universidad de Jaén
 * [Manuel Palomo Duarte](https://produccioncientifica.uca.es/investigadores/113142/detalle) — Universidad de Cádiz
 * [María Isabel García Arenas](https://www.ugr.es/personal/maria-isabel-garcia-arenas) — Universidad de Granada
 * [Pablo García Sánchez](https://fergunet.github.io/) — Universidad de Granada
 * [Salvador Ros Muñoz](https://www.uned.es/universidad/docentes/informatica/salvador-ros-munoz.html) — Universidad Nacional de Educación a Distancia
+* [Silvia María Terrasa Barrena](https://www.upv.es/ficha-personal/silterb1) — Universitat Politècnica de València

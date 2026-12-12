@@ -5,15 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Petición de ponencias y cómo presentar propuestas para la Jornada sobre IA Soberana en la Universidad.">
   <title>Petición de ponencias — Jornada sobre IA Soberana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="js/theme-init.js"></script>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
   <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="Jornada sobre IA Soberana, inicio">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="JIASU, inicio">
         <span class="brand-mark" aria-hidden="true">JIASU</span>
-        <span class="brand-name">Jornada sobre IA Soberana en la Universidad</span>
+        <span class="brand-name">Jornada sobre IA Soberana</span>
       </a>
       <nav class="site-nav" aria-label="Navegación principal">
         <a href="index.html">Inicio</a>
@@ -21,38 +26,44 @@
         <a href="organizacion.html">Organización</a>
         <a href="contribuciones.html" aria-current="page">Ponencias</a>
       </nav>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Activar modo oscuro" aria-pressed="false">
+        <span class="ico-moon" aria-hidden="true">☾</span>
+        <span class="ico-sun" aria-hidden="true">☀</span>
+      </button>
     </div>
   </header>
 
   <main id="contenido">
     <section class="page-hero">
-      <div class="page-hero-inner">
-        <p class="eyebrow">Comparte tu experiencia</p>
-        <h1>Petición de ponencias</h1>
-        <p>Contribuye al diálogo sobre inteligencia artificial abierta en la universidad.</p>
+      <div class="hero-glow glow-one" aria-hidden="true"></div>
+      <div class="container page-hero-inner">
+        <p class="eyebrow reveal">Comparte tu experiencia</p>
+        <h1 class="reveal">Petición de ponencias</h1>
+        <p class="subtitle reveal">Contribuye al diálogo sobre inteligencia artificial abierta en la universidad.</p>
       </div>
     </section>
-    <div class="content-width contributions-content">
-      <section class="call-intro">
-        <p class="lead">Invitamos a la comunidad universitaria a presentar propuestas para compartir experiencias y conocimientos sobre inteligencia artificial abierta en la universidad. Queremos conocer tanto iniciativas ya en marcha como proyectos en preparación, aprendizajes obtenidos y retos pendientes.</p>
+
+    <div class="contrib-content">
+      <section class="call-intro reveal">
+        <p>Invitamos a la comunidad universitaria a presentar propuestas para compartir experiencias y conocimientos sobre inteligencia artificial abierta en la universidad. Queremos conocer tanto iniciativas ya en marcha como proyectos en preparación, aprendizajes obtenidos y retos pendientes.</p>
       </section>
 
-      <section class="content-section">
-        <p class="eyebrow eyebrow-dark">Temas de interés</p>
+      <section class="content-section reveal">
+        <p class="eyebrow">Temas de interés</p>
         <h2>¿Qué propuestas buscamos?</h2>
         <ul class="interest-list">
-          <li><span class="list-icon" aria-hidden="true">01</span><span>Experiencias de uso de IA abierta en <strong>investigación, docencia o gestión universitaria</strong>.</span></li>
-          <li><span class="list-icon" aria-hidden="true">02</span><span>Planes de despliegue de modelos, herramientas e infraestructuras abiertas en universidades.</span></li>
-          <li><span class="list-icon" aria-hidden="true">03</span><span>Estrategias institucionales y políticas para adoptar una IA abierta, soberana, responsable y sostenible.</span></li>
-          <li><span class="list-icon" aria-hidden="true">04</span><span>Diseños y planes técnicos: arquitectura, infraestructura, integración, operación, seguridad y evaluación.</span></li>
-          <li><span class="list-icon" aria-hidden="true">05</span><span>Comparativas de modelos, herramientas, plataformas o enfoques, con criterios y resultados que puedan ser útiles a otras universidades.</span></li>
-          <li><span class="list-icon" aria-hidden="true">06</span><span>Casos prácticos, demostraciones y lecciones aprendidas, incluidos los problemas encontrados y las soluciones exploradas.</span></li>
+          <li><span>Experiencias de uso de IA abierta en <strong>investigación, docencia o gestión universitaria</strong>.</span></li>
+          <li><span>Planes de despliegue de modelos, herramientas e infraestructuras abiertas en universidades.</span></li>
+          <li><span>Estrategias institucionales y políticas para adoptar una IA abierta, soberana, responsable y sostenible.</span></li>
+          <li><span>Diseños y planes técnicos: arquitectura, infraestructura, integración, operación, seguridad y evaluación.</span></li>
+          <li><span>Comparativas de modelos, herramientas, plataformas o enfoques, con criterios y resultados que puedan ser útiles a otras universidades.</span></li>
+          <li><span>Casos prácticos, demostraciones y lecciones aprendidas, incluidos los problemas encontrados y las soluciones exploradas.</span></li>
         </ul>
         <div class="note-box"><strong>Contenido de la propuesta.</strong> Explica brevemente el tema y su contexto, qué experiencia o enfoque compartirás y qué aprendizajes puede llevarse el público. Se recomienda incluir también el título, el tipo de contribución, la duración aproximada y una breve presentación de quienes la impartirán.</div>
       </section>
 
-      <section class="content-section submission-section">
-        <p class="eyebrow eyebrow-dark">Envío de propuestas</p>
+      <section class="content-section reveal">
+        <p class="eyebrow">Envío de propuestas</p>
         <h2>Cómo enviar una propuesta</h2>
         <p>Las propuestas se envían mediante un <em>pull request</em> al <a href="https://github.com/jornadaiasu/propuestas">repositorio de propuestas en GitHub</a>. Puedes hacerlo desde la interfaz web; no hace falta usar Git desde la línea de comandos.</p>
         <ol class="steps-list">
@@ -72,15 +83,15 @@
         <p>Si prefieres trabajar con Git, clona tu fork, añade el fichero Markdown en la raíz del repositorio, haz commit y push a una rama y abre el pull request desde GitHub. Si tienes dificultades con el envío, puedes abrir una <a href="https://github.com/jornadaiasu/propuestas/issues">incidencia (issue)</a> en el repositorio de propuestas.</p>
       </section>
 
-      <section class="content-section">
+      <section class="content-section reveal">
         <h2>Cómo saber cómo progresa mi propuesta</h2>
         <p>Una vez enviada la propuesta, guarda el enlace a la <em>pull request</em> para poder consultarla. La organización dejará comentarios en ella; conviene revisarlos y atender las sugerencias o peticiones de cambios.</p>
         <p>Si la propuesta se acepta, se incluirá en el repositorio y, posteriormente, en el programa de la Jornada. Mantente atento a la <em>pull request</em> y a la publicación del programa para comprobar cuándo se actualizan.</p>
         <p>Si tienes cualquier duda, abre un <a href="https://github.com/jornadaiasu/propuestas/issues">issue en el repositorio de propuestas</a>.</p>
       </section>
 
-      <section class="content-section dates-section">
-        <p class="eyebrow eyebrow-dark">Calendario</p>
+      <section class="content-section reveal">
+        <p class="eyebrow">Calendario</p>
         <h2>Fechas importantes</h2>
         <p class="status-note">Fechas propuestas, pendientes de confirmación por la organización.</p>
         <ol class="timeline">
@@ -94,10 +105,12 @@
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
+    <div class="container footer-inner">
       <p><strong>JIASU: Jornada sobre IA Soberana en la Universidad</strong><br>12 de febrero de 2027 · Campus de Móstoles, Universidad Rey Juan Carlos</p>
       <a href="index.html">Volver al inicio <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
