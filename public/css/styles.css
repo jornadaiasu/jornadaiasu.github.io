@@ -111,9 +111,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
   display: grid; place-items: center; min-width: 72px; height: 44px; padding-inline: .6rem;
   background: var(--brand-mark-bg); color: var(--brand-mark-fg);
   border-radius: 12px 12px 12px 3px;
-  font-size: 1rem; font-weight: 800; letter-spacing: .03em;
+  font-size: 2rem; font-weight: 800; letter-spacing: .03em;
 }
-.brand-name { font-family: Fraunces, Georgia, serif; font-size: 1rem; font-weight: 600; letter-spacing: -.01em; }
+.brand-name { font-family: Fraunces, Georgia, serif; font-size: 2rem; font-weight: 600; letter-spacing: -.01em; }
 .site-nav { display: flex; align-items: center; gap: .25rem; }
 .site-nav a {
   padding: .5rem .85rem; border-radius: 999px;
@@ -393,7 +393,7 @@ code {
   .site-nav::-webkit-scrollbar { display: none; }
   .site-nav a { flex: none; }
   .theme-toggle { position: absolute; right: 0; top: .95rem; }
-  .brand-name { font-size: .92rem; }
+  .brand-name { font-size: 1.84rem; }
   .facts { grid-template-columns: 1fr; }
   .cta-inner { align-items: flex-start; flex-direction: column; }
   .people-grid { grid-template-columns: 1fr; }
