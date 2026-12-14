@@ -23,11 +23,13 @@
 * [Jessica Díaz Fernández](https://portalcientifico.upm.es/es/ipublic/researcher/309450) — Universidad Politécnica de Madrid
 * [Joaquín Peña Siles](https://www.us.es/trabaja-en-la-us/directorio/joaquin-pena-siles) — Universidad de Sevilla
 * [José Elías Herrero Jaraba](https://sideral.unizar.es/sideral/cv/jose-elias-herrero-jaraba) — Universidad de Zaragoza
+* [José María García Rodríguez](https://departamento.us.es/lsi/profesor/garcia-rodriguez-jose-maria/) — Universidad de Sevilla
 * [Juanan Pereira Varela](https://ekoizpen-zientifikoa.ehu.eus/investigadores/125397/detalle) — Euskal Herriko Unibertsitatea
 * [Maite Martín Valdivia](https://blogs.ujaen.es/maite/) — Universidad de Jaén
 * [Manuel Palomo Duarte](https://produccioncientifica.uca.es/investigadores/113142/detalle) — Universidad de Cádiz
 * [Marcela Fabiana Genero Bocco](https://alarcos.esi.uclm.es/per/mgenero/) — Universidad de Castilla-La Mancha
 * [María Isabel García Arenas](https://www.ugr.es/personal/maria-isabel-garcia-arenas) — Universidad de Granada
+* [Pablo Fernández Montes](https://www.us.es/trabaja-en-la-us/directorio/pablo-fernandez-montes) — Universidad de Sevilla
 * [Pablo García Sánchez](https://fergunet.github.io/) — Universidad de Granada
 * [Pablo Pavón Mariño](https://portalinvestigacion.upct.es/investigadores/183663/detalle) — Universidad Politécnica de Cartagena
 * [Roberto Rodríguez Echeverría](https://i3lab.unex.es/es/author/roberto-rodriguez-echeverria/) — Universidad de Extremadura
