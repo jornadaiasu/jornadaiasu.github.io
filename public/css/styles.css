@@ -332,6 +332,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-
   border: 1px solid var(--line); border-radius: 14px;
 }
 .note-box strong { font-weight: 750; }
+.note-box ul { margin: .7rem 0; padding-left: 1.3rem; }
 
 .steps-list { display: grid; gap: 1.5rem; margin: 1.6rem 0; padding: 0; list-style: none; }
 .steps-list > li { display: block; }
