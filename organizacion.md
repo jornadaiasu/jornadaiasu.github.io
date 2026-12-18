@@ -23,6 +23,7 @@
 * [Jessica Díaz Fernández](https://portalcientifico.upm.es/es/ipublic/researcher/309450) — Universidad Politécnica de Madrid
 * [Joaquín Peña Siles](https://www.us.es/trabaja-en-la-us/directorio/joaquin-pena-siles) — Universidad de Sevilla
 * [José Elías Herrero Jaraba](https://sideral.unizar.es/sideral/cv/jose-elias-herrero-jaraba) — Universidad de Zaragoza
+* [José María Fontanillo Muñiz](https://www.rediris.es/) — RedIris
 * [José María García Rodríguez](https://departamento.us.es/lsi/profesor/garcia-rodriguez-jose-maria/) — Universidad de Sevilla
 * [Juanan Pereira Varela](https://ekoizpen-zientifikoa.ehu.eus/investigadores/125397/detalle) — Euskal Herriko Unibertsitatea
 * [Maite Martín Valdivia](https://blogs.ujaen.es/maite/) — Universidad de Jaén
